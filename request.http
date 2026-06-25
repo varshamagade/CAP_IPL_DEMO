@@ -1,0 +1,35 @@
+### Get teams call
+GET http://localhost:4004/odata/v4/cap-ipl-/Team
+Content-Type: application/json
+Accept: application/json
+ 
+### POST teams call
+POST http://localhost:4004/odata/v4/cap-ipl-/Team
+Content-Type: application/json
+Accept: application/json
+
+{
+    "name" : "GT",
+    "description" : "gujarat Titans",
+    "captian" : "Shubham gill",
+    "coach" : "Ashish Nehra",
+    "owner" : "Torrent Gujarat Titans Private Limited",
+    "player_PlayerID" : 1,
+    "player_PlayerName" : "Sai Sudharsan",
+    "player_Age" : 26
+}
+
+### Patch teams call
+PATCH http://localhost:4004/odata/v4/cap-ipl-/Team(34031d88-1d87-4e4f-9668-cea79448e65a)
+Content-Type: application/json
+Accept: application/json
+
+{ 
+    "owner" : "JSW GMR Cricket Pvt Ltd"
+}
+
+### Delete teams call
+DELETE http://localhost:4004/odata/v4/cap-ipl-/Team(36a8630a-71da-49c6-b202-d94224002d7b)
+Content-Type: application/json
+Accept: application/json
+
